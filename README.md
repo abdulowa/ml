@@ -7,7 +7,7 @@
 Откройте терминал в папке, куда хотите скачать проект. Склонируйте репозиторий и перейдите в созданную папку.
 
 ```bash
-git clone https://github.com/abdulowa/ml_project.git
+git clone https://github.com/abdulowa/ml.git
 cd ml_project
 ```
 
