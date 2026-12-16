@@ -8,10 +8,10 @@
 
 ```bash
 git clone https://github.com/abdulowa/ml.git
-cd ml_project
+cd ml
 ```
 
-Откройте папку `ml_project` в VS Code или другом редакторе. Все следующие команды выполняйте в терминале из этой папки. В ней должны быть файлы `project.ipynb`, `run.py` и `requirements.txt`.
+Откройте папку `ml` в VS Code или другом редакторе. Все следующие команды выполняйте в терминале из этой папки. В ней должны быть файлы `project.ipynb`, `run.py` и `requirements.txt`.
 
 ## 2. Виртуальное окружение
 
